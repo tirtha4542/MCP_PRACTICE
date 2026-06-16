@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+
+tavily
+langchain-mistralai
+python-dotenv
+langgraph
+langsmith
+langchain_tavily
+langchain-mcp-adapters
+mcp
